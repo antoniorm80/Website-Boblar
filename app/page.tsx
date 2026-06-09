@@ -23,13 +23,13 @@ export default function Home() {
             BOBLAR, tu agencia de viajes 
           </h1>
           <p className="text-xl md:text-2xl max-w-2xl text-gray-200">
-            Experience stunning visuals with our video background hero section
+            Vive una experiencia en🍍"Fondo de Biki" 👙
           </p>
           <Link
-            href="/imagekit"
+            href="#"
             className="bg-white text-black px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition-colors"
           >
-            Visit ImageKit version
+            Planear Viaje
           </Link>
         </div>
       </div>
